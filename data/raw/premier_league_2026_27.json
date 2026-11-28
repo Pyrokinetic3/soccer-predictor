@@ -1673,9 +1673,12 @@
       "team1": "Leeds United FC",
       "team2": "Coventry City FC",
       "score": {
-        "ft": null
+        "ft": [
+          3,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560652
     },
     {
@@ -1685,9 +1688,12 @@
       "team1": "Manchester United FC",
       "team2": "Brentford FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          4
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560655
     },
     {
@@ -1697,9 +1703,12 @@
       "team1": "Ipswich Town FC",
       "team2": "Aston Villa FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560653
     },
     {

@@ -1,6 +1,87 @@
 {
-  "generated_at": "2026-11-28T07:58:21.231401+00:00",
+  "generated_at": "2026-11-28T20:15:21.662155+00:00",
   "fixtures": [
+    {
+      "season": "2026_27",
+      "date": "2026-11-28",
+      "home_team": "Ipswich Town FC",
+      "away_team": "Aston Villa FC",
+      "probabilities": {
+        "home_win": 0.19931587355436367,
+        "draw": 0.3078316512663004,
+        "away_win": 0.49285247517933595
+      },
+      "features": {
+        "home_elo_before": 1386.7712441084639,
+        "away_elo_before": 1611.7134731223898,
+        "elo_difference": -224.94222901392595,
+        "home_form_5": 0.4,
+        "away_form_5": 1.8,
+        "home_goals_scored_5": 1.2,
+        "home_goals_conceded_5": 2.0,
+        "away_goals_scored_5": 1.6,
+        "away_goals_conceded_5": 1.2
+      },
+      "recorded_at": "2026-11-27T21:25:26.622976+00:00",
+      "kickoff_at": "2026-11-28T17:30:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 2,
+      "away_goals": 2
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-11-28",
+      "home_team": "Leeds United FC",
+      "away_team": "Coventry City FC",
+      "probabilities": {
+        "home_win": 0.5485515892085935,
+        "draw": 0.2791178574247809,
+        "away_win": 0.17233055336662567
+      },
+      "features": {
+        "home_elo_before": 1599.028162845452,
+        "away_elo_before": 1482.5515229816424,
+        "elo_difference": 116.47663986380962,
+        "home_form_5": 1.6,
+        "away_form_5": 1.2,
+        "home_goals_scored_5": 1.2,
+        "home_goals_conceded_5": 0.8,
+        "away_goals_scored_5": 1.6,
+        "away_goals_conceded_5": 2.0
+      },
+      "recorded_at": "2026-11-27T21:25:26.622976+00:00",
+      "kickoff_at": "2026-11-28T15:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-11-28",
+      "home_team": "Manchester United FC",
+      "away_team": "Brentford FC",
+      "probabilities": {
+        "home_win": 0.3748767121132546,
+        "draw": 0.222649438937147,
+        "away_win": 0.4024738489495983
+      },
+      "features": {
+        "home_elo_before": 1573.8485810741552,
+        "away_elo_before": 1598.4386825945135,
+        "elo_difference": -24.590101520358303,
+        "home_form_5": 0.4,
+        "away_form_5": 1.4,
+        "home_goals_scored_5": 1.0,
+        "home_goals_conceded_5": 2.8,
+        "away_goals_scored_5": 1.6,
+        "away_goals_conceded_5": 1.0
+      },
+      "recorded_at": "2026-11-23T23:59:42.338882+00:00",
+      "kickoff_at": "2026-11-28T15:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 0,
+      "away_goals": 4
+    },
     {
       "season": "2026_27",
       "date": "2026-11-27",
