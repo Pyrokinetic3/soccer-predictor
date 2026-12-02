@@ -1808,9 +1808,12 @@
       "team1": "Coventry City FC",
       "team2": "Ipswich Town FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560668
     },
     {

@@ -1,31 +1,8 @@
 {
-  "generated_at": "2026-11-30T08:36:50.650389+00:00",
-  "history_through": "2026-11-29",
+  "generated_at": "2026-12-02T02:53:37.746663+00:00",
+  "history_through": "2026-12-01",
   "round": "Next 10 fixtures",
   "fixtures": [
-    {
-      "season": "2026_27",
-      "date": "2026-12-01",
-      "home_team": "Coventry City FC",
-      "away_team": "Ipswich Town FC",
-      "probabilities": {
-        "home_win": 0.4313289316992381,
-        "draw": 0.2926011553705189,
-        "away_win": 0.2760699129302431
-      },
-      "features": {
-        "home_elo_before": 1471.4629081203243,
-        "away_elo_before": 1396.0689290473254,
-        "elo_difference": 75.39397907299895,
-        "home_form_5": 1.2,
-        "away_form_5": 0.6,
-        "home_goals_scored_5": 1.4,
-        "home_goals_conceded_5": 2.0,
-        "away_goals_scored_5": 1.2,
-        "away_goals_conceded_5": 1.8
-      },
-      "recorded_at": "2026-11-28T20:15:21.662155+00:00"
-    },
     {
       "season": "2026_27",
       "date": "2026-12-02",
@@ -232,6 +209,29 @@
         "away_goals_conceded_5": 1.0
       },
       "recorded_at": "2026-11-29T20:39:24.857697+00:00"
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-12-05",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Brighton & Hove Albion FC",
+      "probabilities": {
+        "home_win": 0.3298857186712911,
+        "draw": 0.27658439482591624,
+        "away_win": 0.39352988650279275
+      },
+      "features": {
+        "home_elo_before": 1525.3767014252078,
+        "away_elo_before": 1614.5947996711736,
+        "elo_difference": -89.21809824596585,
+        "home_form_5": 1.4,
+        "away_form_5": 1.2,
+        "home_goals_scored_5": 1.4,
+        "home_goals_conceded_5": 1.6,
+        "away_goals_scored_5": 0.6,
+        "away_goals_conceded_5": 1.0
+      },
+      "recorded_at": "2026-12-02T02:53:37.746663+00:00"
     }
   ]
 }
