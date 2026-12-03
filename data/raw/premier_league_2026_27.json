@@ -1823,9 +1823,12 @@
       "team1": "Liverpool FC",
       "team2": "Sunderland AFC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560663
     },
     {
@@ -1835,9 +1838,12 @@
       "team1": "Hull City AFC",
       "team2": "Nottingham Forest FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560664
     },
     {
@@ -1847,9 +1853,12 @@
       "team1": "Chelsea FC",
       "team2": "Crystal Palace FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560665
     },
     {
@@ -1859,9 +1868,12 @@
       "team1": "Manchester City FC",
       "team2": "Leeds United FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560669
     },
     {
@@ -1871,9 +1883,12 @@
       "team1": "Aston Villa FC",
       "team2": "Everton FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560666
     },
     {
@@ -1883,9 +1898,12 @@
       "team1": "Brentford FC",
       "team2": "Arsenal FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560667
     },
     {
@@ -1895,9 +1913,12 @@
       "team1": "Newcastle United FC",
       "team2": "Manchester United FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560670
     },
     {
@@ -1907,9 +1928,12 @@
       "team1": "AFC Bournemouth",
       "team2": "Brighton & Hove Albion FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560671
     },
     {
