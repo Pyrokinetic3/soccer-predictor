@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-03T07:41:35.058514+00:00",
+  "generated_at": "2026-12-04T08:00:24.323464+00:00",
   "fixtures": [
+    {
+      "season": "2026_27",
+      "date": "2026-12-03",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Fulham FC",
+      "probabilities": {
+        "home_win": 0.3847518587317475,
+        "draw": 0.35581464631573145,
+        "away_win": 0.25943349495252105
+      },
+      "features": {
+        "home_elo_before": 1534.6835828998048,
+        "away_elo_before": 1521.3140225634927,
+        "elo_difference": 13.369560336312134,
+        "home_form_5": 2.4,
+        "away_form_5": 1.2,
+        "home_goals_scored_5": 1.6,
+        "home_goals_conceded_5": 0.2,
+        "away_goals_scored_5": 1.0,
+        "away_goals_conceded_5": 1.0
+      },
+      "recorded_at": "2026-11-29T20:39:24.857697+00:00",
+      "kickoff_at": "2026-12-03T20:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 1,
+      "away_goals": 1
+    },
     {
       "season": "2026_27",
       "date": "2026-12-02",
