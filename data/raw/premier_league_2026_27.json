@@ -1958,22 +1958,13 @@
       "team1": "Chelsea FC",
       "team2": "Liverpool FC",
       "score": {
-        "ft": null
+        "ft": [
+          3,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560676
-    },
-    {
-      "round": "Matchday 14",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "team1": "Manchester United FC",
-      "team2": "Coventry City FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560673
     },
     {
       "round": "Matchday 14",
@@ -1982,9 +1973,12 @@
       "team1": "Leeds United FC",
       "team2": "Ipswich Town FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560674
     },
     {
@@ -1994,9 +1988,12 @@
       "team1": "AFC Bournemouth",
       "team2": "Hull City AFC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560678
     },
     {
@@ -2006,10 +2003,28 @@
       "team1": "Aston Villa FC",
       "team2": "Crystal Palace FC",
       "score": {
-        "ft": null
+        "ft": [
+          3,
+          3
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560679
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-05",
+      "time": "16:35",
+      "team1": "Manchester United FC",
+      "team2": "Coventry City FC",
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      },
+      "status": "FINISHED",
+      "source_id": 560673
     },
     {
       "round": "Matchday 14",
@@ -2018,9 +2033,12 @@
       "team1": "Nottingham Forest FC",
       "team2": "Brighton & Hove Albion FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560680
     },
     {
@@ -2032,7 +2050,7 @@
       "score": {
         "ft": null
       },
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source_id": 560677
     },
     {
