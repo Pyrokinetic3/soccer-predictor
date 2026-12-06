@@ -2048,9 +2048,12 @@
       "team1": "Brentford FC",
       "team2": "Manchester City FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          1
+        ]
       },
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source_id": 560677
     },
     {

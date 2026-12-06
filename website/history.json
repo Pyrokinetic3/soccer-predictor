@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-05T20:38:43.505423+00:00",
+  "generated_at": "2026-12-06T07:44:57.715351+00:00",
   "fixtures": [
+    {
+      "season": "2026_27",
+      "date": "2026-12-05",
+      "home_team": "Brentford FC",
+      "away_team": "Manchester City FC",
+      "probabilities": {
+        "home_win": 0.3476613853679188,
+        "draw": 0.3288486246668804,
+        "away_win": 0.32348998996520073
+      },
+      "features": {
+        "home_elo_before": 1627.0284755088974,
+        "away_elo_before": 1722.6460622082527,
+        "elo_difference": -95.61758669935534,
+        "home_form_5": 2.0,
+        "away_form_5": 1.0,
+        "home_goals_scored_5": 2.2,
+        "home_goals_conceded_5": 0.6,
+        "away_goals_scored_5": 1.2,
+        "away_goals_conceded_5": 1.4
+      },
+      "recorded_at": "2026-12-03T07:41:35.058514+00:00",
+      "kickoff_at": "2026-12-05T20:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 1,
+      "away_goals": 1
+    },
     {
       "season": "2026_27",
       "date": "2026-12-05",
