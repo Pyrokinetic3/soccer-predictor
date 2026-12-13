@@ -1,6 +1,141 @@
 {
-  "generated_at": "2026-12-13T04:37:07.203467+00:00",
+  "generated_at": "2026-12-13T21:51:48.399635+00:00",
   "fixtures": [
+    {
+      "season": "2026_27",
+      "date": "2026-12-13",
+      "home_team": "Crystal Palace FC",
+      "away_team": "Manchester United FC",
+      "probabilities": {
+        "home_win": 0.3349642467938335,
+        "draw": 0.2819145973899025,
+        "away_win": 0.383121155816264
+      },
+      "features": {
+        "home_elo_before": 1414.4070327864054,
+        "away_elo_before": 1550.097454383078,
+        "elo_difference": -135.69042159667265,
+        "home_form_5": 0.2,
+        "away_form_5": 0.8,
+        "home_goals_scored_5": 1.8,
+        "home_goals_conceded_5": 2.8,
+        "away_goals_scored_5": 1.6,
+        "away_goals_conceded_5": 3.0
+      },
+      "recorded_at": "2026-12-12T09:43:10.372532+00:00",
+      "kickoff_at": "2026-12-13T19:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-12-13",
+      "home_team": "Coventry City FC",
+      "away_team": "Aston Villa FC",
+      "probabilities": {
+        "home_win": 0.283054032763542,
+        "draw": 0.29643403500878246,
+        "away_win": 0.42051193222767547
+      },
+      "features": {
+        "home_elo_before": 1470.209925187158,
+        "away_elo_before": 1604.0259907438158,
+        "elo_difference": -133.8160655566578,
+        "home_form_5": 1.2,
+        "away_form_5": 1.4,
+        "home_goals_scored_5": 1.4,
+        "home_goals_conceded_5": 2.2,
+        "away_goals_scored_5": 2.2,
+        "away_goals_conceded_5": 2.0
+      },
+      "recorded_at": "2026-12-06T20:40:11.330845+00:00",
+      "kickoff_at": "2026-12-13T16:30:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 0,
+      "away_goals": 6
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-12-13",
+      "home_team": "Sunderland AFC",
+      "away_team": "Nottingham Forest FC",
+      "probabilities": {
+        "home_win": 0.39108578200048855,
+        "draw": 0.3120868221048376,
+        "away_win": 0.29682739589467383
+      },
+      "features": {
+        "home_elo_before": 1516.915810597791,
+        "away_elo_before": 1531.6898276497884,
+        "elo_difference": -14.774017051997362,
+        "home_form_5": 1.4,
+        "away_form_5": 1.6,
+        "home_goals_scored_5": 0.6,
+        "home_goals_conceded_5": 0.8,
+        "away_goals_scored_5": 1.4,
+        "away_goals_conceded_5": 1.2
+      },
+      "recorded_at": "2026-12-12T09:43:10.372532+00:00",
+      "kickoff_at": "2026-12-13T14:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 2,
+      "away_goals": 2
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-12-13",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Everton FC",
+      "probabilities": {
+        "home_win": 0.521932472566748,
+        "draw": 0.2789889318773185,
+        "away_win": 0.19907859555593344
+      },
+      "features": {
+        "home_elo_before": 1618.3426197171848,
+        "away_elo_before": 1535.7435619214784,
+        "elo_difference": 82.59905779570636,
+        "home_form_5": 1.0,
+        "away_form_5": 1.0,
+        "home_goals_scored_5": 0.4,
+        "home_goals_conceded_5": 0.6,
+        "away_goals_scored_5": 1.4,
+        "away_goals_conceded_5": 2.0
+      },
+      "recorded_at": "2026-12-06T20:40:11.330845+00:00",
+      "kickoff_at": "2026-12-13T14:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-12-13",
+      "home_team": "Arsenal FC",
+      "away_team": "AFC Bournemouth",
+      "probabilities": {
+        "home_win": 0.6574851258123674,
+        "draw": 0.18489434662672086,
+        "away_win": 0.15762052756091163
+      },
+      "features": {
+        "home_elo_before": 1781.4571722870971,
+        "away_elo_before": 1638.8882550533422,
+        "elo_difference": 142.56891723375497,
+        "home_form_5": 1.4,
+        "away_form_5": 2.0,
+        "home_goals_scored_5": 1.4,
+        "home_goals_conceded_5": 1.2,
+        "away_goals_scored_5": 1.2,
+        "away_goals_conceded_5": 0.8
+      },
+      "recorded_at": "2026-12-06T20:40:11.330845+00:00",
+      "kickoff_at": "2026-12-13T14:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 4,
+      "away_goals": 1
+    },
     {
       "season": "2026_27",
       "date": "2026-12-12",
