@@ -2108,9 +2108,12 @@
       "team1": "Ipswich Town FC",
       "team2": "Newcastle United FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          3
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560686
     },
     {
@@ -2120,9 +2123,12 @@
       "team1": "Liverpool FC",
       "team2": "Leeds United FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560690
     },
     {
@@ -2132,9 +2138,12 @@
       "team1": "Fulham FC",
       "team2": "Brentford FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560691
     },
     {
@@ -2144,9 +2153,12 @@
       "team1": "Manchester City FC",
       "team2": "Chelsea FC",
       "score": {
-        "ft": null
+        "ft": [
+          3,
+          3
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560689
     },
     {
