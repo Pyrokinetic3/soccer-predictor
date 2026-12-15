@@ -1,31 +1,8 @@
 {
-  "generated_at": "2026-12-14T14:24:07.630267+00:00",
-  "history_through": "2026-12-13",
+  "generated_at": "2026-12-15T14:04:40.824420+00:00",
+  "history_through": "2026-12-14",
   "round": "Next 10 fixtures",
   "fixtures": [
-    {
-      "season": "2026_27",
-      "date": "2026-12-14",
-      "home_team": "Hull City AFC",
-      "away_team": "Tottenham Hotspur FC",
-      "probabilities": {
-        "home_win": 0.41954412423806736,
-        "draw": 0.30697520393226024,
-        "away_win": 0.27348067182967234
-      },
-      "features": {
-        "home_elo_before": 1570.2238561543911,
-        "away_elo_before": 1541.9298015995068,
-        "elo_difference": 28.29405455488427,
-        "home_form_5": 2.0,
-        "away_form_5": 1.6,
-        "home_goals_scored_5": 1.6,
-        "home_goals_conceded_5": 0.8,
-        "away_goals_scored_5": 1.2,
-        "away_goals_conceded_5": 0.6
-      },
-      "recorded_at": "2026-12-13T21:51:48.399635+00:00"
-    },
     {
       "season": "2026_27",
       "date": "2026-12-19",
@@ -55,22 +32,22 @@
       "home_team": "Liverpool FC",
       "away_team": "Tottenham Hotspur FC",
       "probabilities": {
-        "home_win": 0.509217383200468,
-        "draw": 0.26301997231492075,
-        "away_win": 0.22776264448461125
+        "home_win": 0.5369793028078172,
+        "draw": 0.2564124662706426,
+        "away_win": 0.20660823092154007
       },
       "features": {
         "home_elo_before": 1636.516739965511,
-        "away_elo_before": 1541.9298015995068,
-        "elo_difference": 94.58693836600423,
+        "away_elo_before": 1526.3619973327511,
+        "elo_difference": 110.15474263275996,
         "home_form_5": 1.6,
         "away_form_5": 1.6,
         "home_goals_scored_5": 1.4,
         "home_goals_conceded_5": 1.0,
         "away_goals_scored_5": 1.2,
-        "away_goals_conceded_5": 0.6
+        "away_goals_conceded_5": 0.8
       },
-      "recorded_at": "2026-12-13T04:37:07.203467+00:00"
+      "recorded_at": "2026-12-15T14:04:40.824420+00:00"
     },
     {
       "season": "2026_27",
@@ -124,22 +101,22 @@
       "home_team": "Manchester City FC",
       "away_team": "Hull City AFC",
       "probabilities": {
-        "home_win": 0.6132365304825109,
-        "draw": 0.21422044723086361,
-        "away_win": 0.17254302228662552
+        "home_win": 0.6190470919054014,
+        "draw": 0.20994691947492689,
+        "away_win": 0.1710059886196716
       },
       "features": {
         "home_elo_before": 1709.039545467512,
-        "away_elo_before": 1570.2238561543911,
-        "elo_difference": 138.81568931312086,
+        "away_elo_before": 1585.7916604211468,
+        "elo_difference": 123.24788504636513,
         "home_form_5": 1.4,
-        "away_form_5": 2.0,
+        "away_form_5": 2.6,
         "home_goals_scored_5": 1.8,
         "home_goals_conceded_5": 1.4,
-        "away_goals_scored_5": 1.6,
-        "away_goals_conceded_5": 0.8
+        "away_goals_scored_5": 2.0,
+        "away_goals_conceded_5": 0.6
       },
-      "recorded_at": "2026-12-14T14:24:07.630267+00:00"
+      "recorded_at": "2026-12-15T14:04:40.824420+00:00"
     },
     {
       "season": "2026_27",
@@ -232,6 +209,29 @@
         "away_goals_conceded_5": 2.6
       },
       "recorded_at": "2026-12-14T14:24:07.630267+00:00"
+    },
+    {
+      "season": "2026_27",
+      "date": "2026-12-21",
+      "home_team": "Chelsea FC",
+      "away_team": "Aston Villa FC",
+      "probabilities": {
+        "home_win": 0.3542394161451373,
+        "draw": 0.2844175631422136,
+        "away_win": 0.36134302071264907
+      },
+      "features": {
+        "home_elo_before": 1566.2939248259497,
+        "away_elo_before": 1619.2926196631483,
+        "elo_difference": -52.99869483719863,
+        "home_form_5": 1.4,
+        "away_form_5": 1.8,
+        "home_goals_scored_5": 2.2,
+        "home_goals_conceded_5": 2.2,
+        "away_goals_scored_5": 2.6,
+        "away_goals_conceded_5": 1.2
+      },
+      "recorded_at": "2026-12-15T14:04:40.824420+00:00"
     }
   ]
 }

@@ -2243,9 +2243,12 @@
       "team1": "Hull City AFC",
       "team2": "Tottenham Hotspur FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560684
     },
     {
