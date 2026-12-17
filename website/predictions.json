@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:04:40.824420+00:00",
+  "generated_at": "2026-12-17T13:20:55.978182+00:00",
   "history_through": "2026-12-14",
   "round": "Next 10 fixtures",
   "fixtures": [
@@ -10,8 +10,8 @@
       "away_team": "Coventry City FC",
       "probabilities": {
         "home_win": 0.6801017722197041,
-        "draw": 0.20083507502467066,
-        "away_win": 0.11906315275562528
+        "draw": 0.2008350750246706,
+        "away_win": 0.11906315275562522
       },
       "features": {
         "home_elo_before": 1628.962347305657,
@@ -24,7 +24,7 @@
         "away_goals_scored_5": 1.2,
         "away_goals_conceded_5": 2.8
       },
-      "recorded_at": "2026-12-14T14:24:07.630267+00:00"
+      "recorded_at": "2026-12-17T13:20:55.978182+00:00"
     },
     {
       "season": "2026_27",
@@ -34,7 +34,7 @@
       "probabilities": {
         "home_win": 0.5369793028078172,
         "draw": 0.2564124662706426,
-        "away_win": 0.20660823092154007
+        "away_win": 0.2066082309215401
       },
       "features": {
         "home_elo_before": 1636.516739965511,
@@ -47,7 +47,7 @@
         "away_goals_scored_5": 1.2,
         "away_goals_conceded_5": 0.8
       },
-      "recorded_at": "2026-12-15T14:04:40.824420+00:00"
+      "recorded_at": "2026-12-17T13:20:55.978182+00:00"
     },
     {
       "season": "2026_27",
@@ -125,8 +125,8 @@
       "away_team": "Ipswich Town FC",
       "probabilities": {
         "home_win": 0.6465849439080598,
-        "draw": 0.2359544451684839,
-        "away_win": 0.11746061092345647
+        "draw": 0.23595444516848385,
+        "away_win": 0.11746061092345646
       },
       "features": {
         "home_elo_before": 1631.059815593089,
@@ -139,7 +139,7 @@
         "away_goals_scored_5": 0.6,
         "away_goals_conceded_5": 2.2
       },
-      "recorded_at": "2026-12-14T14:24:07.630267+00:00"
+      "recorded_at": "2026-12-17T13:20:55.978182+00:00"
     },
     {
       "season": "2026_27",
@@ -172,7 +172,7 @@
       "probabilities": {
         "home_win": 0.4590684354144656,
         "draw": 0.3165346163137141,
-        "away_win": 0.22439694827182022
+        "away_win": 0.22439694827182025
       },
       "features": {
         "home_elo_before": 1514.8949598117936,
@@ -185,7 +185,7 @@
         "away_goals_scored_5": 2.0,
         "away_goals_conceded_5": 2.4
       },
-      "recorded_at": "2026-12-14T14:24:07.630267+00:00"
+      "recorded_at": "2026-12-17T13:20:55.978182+00:00"
     },
     {
       "season": "2026_27",
@@ -195,7 +195,7 @@
       "probabilities": {
         "home_win": 0.7457728798921499,
         "draw": 0.17060293599021092,
-        "away_win": 0.08362418411763915
+        "away_win": 0.0836241841176392
       },
       "features": {
         "home_elo_before": 1791.3830800347823,
@@ -208,7 +208,7 @@
         "away_goals_scored_5": 1.0,
         "away_goals_conceded_5": 2.6
       },
-      "recorded_at": "2026-12-14T14:24:07.630267+00:00"
+      "recorded_at": "2026-12-17T13:20:55.978182+00:00"
     },
     {
       "season": "2026_27",
