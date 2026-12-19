@@ -2258,9 +2258,12 @@
       "team1": "Brentford FC",
       "team2": "Newcastle United FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          4
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560695
     },
     {
@@ -2270,9 +2273,12 @@
       "team1": "Leeds United FC",
       "team2": "Fulham FC",
       "score": {
-        "ft": null
+        "ft": [
+          3,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560692
     },
     {
@@ -2282,9 +2288,12 @@
       "team1": "Manchester City FC",
       "team2": "Hull City AFC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560696
     },
     {
@@ -2294,9 +2303,12 @@
       "team1": "AFC Bournemouth",
       "team2": "Coventry City FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560698
     },
     {
@@ -2306,9 +2318,12 @@
       "team1": "Liverpool FC",
       "team2": "Tottenham Hotspur FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560700
     },
     {
