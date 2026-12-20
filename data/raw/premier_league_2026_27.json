@@ -2333,9 +2333,12 @@
       "team1": "Brighton & Hove Albion FC",
       "team2": "Ipswich Town FC",
       "score": {
-        "ft": null
+        "ft": [
+          4,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560693
     },
     {
@@ -2345,9 +2348,12 @@
       "team1": "Nottingham Forest FC",
       "team2": "Everton FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560694
     },
     {
@@ -2357,9 +2363,12 @@
       "team1": "Sunderland AFC",
       "team2": "Crystal Palace FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560697
     },
     {
@@ -2369,9 +2378,12 @@
       "team1": "Arsenal FC",
       "team2": "Manchester United FC",
       "score": {
-        "ft": null
+        "ft": [
+          3,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560699
     },
     {
