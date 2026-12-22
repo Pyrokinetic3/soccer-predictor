@@ -2393,9 +2393,12 @@
       "team1": "Chelsea FC",
       "team2": "Aston Villa FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560701
     },
     {

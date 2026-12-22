@@ -2536,22 +2536,22 @@
       "home_team": "Aston Villa FC",
       "away_team": "Leeds United FC",
       "probabilities": {
-        "home_win": 0.448147084653345,
-        "draw": 0.2853484807182544,
-        "away_win": 0.2665044346284005
+        "home_win": 0.47284175883709323,
+        "draw": 0.2810635713773473,
+        "away_win": 0.2460946697855596
       },
       "features": {
-        "home_elo_before": 1619.2926196631483,
+        "home_elo_before": 1639.1200051985572,
         "away_elo_before": 1622.1950429598235,
-        "elo_difference": -2.902423296675124,
-        "home_form_5": 1.8,
+        "elo_difference": 16.92496223873377,
+        "home_form_5": 2.2,
         "away_form_5": 2.0,
-        "home_goals_scored_5": 2.6,
+        "home_goals_scored_5": 3.0,
         "home_goals_conceded_5": 1.2,
         "away_goals_scored_5": 1.6,
         "away_goals_conceded_5": 0.6
       },
-      "recorded_at": "2026-12-20T21:43:34.986846+00:00"
+      "recorded_at": "2026-12-22T14:16:13.770455+00:00"
     },
     "[\"2026_27\", \"Tottenham Hotspur FC\", \"AFC Bournemouth\"]": {
       "season": "2026_27",
@@ -2582,22 +2582,22 @@
       "home_team": "Coventry City FC",
       "away_team": "Chelsea FC",
       "probabilities": {
-        "home_win": 0.3210102517755198,
-        "draw": 0.2650353480008366,
-        "away_win": 0.41395440022364355
+        "home_win": 0.31760350783876323,
+        "draw": 0.26317881410048094,
+        "away_win": 0.4192176780607558
       },
       "features": {
         "home_elo_before": 1466.3061863215844,
-        "away_elo_before": 1566.2939248259497,
-        "elo_difference": -99.98773850436532,
+        "away_elo_before": 1546.4665392905408,
+        "elo_difference": -80.16035296895643,
         "home_form_5": 0.8,
         "away_form_5": 1.4,
         "home_goals_scored_5": 0.8,
         "home_goals_conceded_5": 2.6,
-        "away_goals_scored_5": 2.2,
-        "away_goals_conceded_5": 2.2
+        "away_goals_scored_5": 2.0,
+        "away_goals_conceded_5": 1.8
       },
-      "recorded_at": "2026-12-22T00:45:37.813596+00:00"
+      "recorded_at": "2026-12-22T14:16:13.770455+00:00"
     },
     "[\"2026_27\", \"Manchester United FC\", \"Nottingham Forest FC\"]": {
       "season": "2026_27",
