@@ -3243,15 +3243,27 @@
     },
     {
       "round": "Matchday 24",
-      "date": "2027-02-06",
-      "time": "15:00",
-      "team1": "Arsenal FC",
-      "team2": "Liverpool FC",
+      "date": "2027-02-05",
+      "time": "20:00",
+      "team1": "Leeds United FC",
+      "team2": "AFC Bournemouth",
       "score": {
         "ft": null
       },
       "status": "TIMED",
-      "source_id": 560772
+      "source_id": 560779
+    },
+    {
+      "round": "Matchday 24",
+      "date": "2027-02-06",
+      "time": "12:30",
+      "team1": "Ipswich Town FC",
+      "team2": "Tottenham Hotspur FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560776
     },
     {
       "round": "Matchday 24",
@@ -3293,54 +3305,18 @@
       "round": "Matchday 24",
       "date": "2027-02-06",
       "time": "15:00",
-      "team1": "Ipswich Town FC",
-      "team2": "Tottenham Hotspur FC",
+      "team1": "Nottingham Forest FC",
+      "team2": "Brentford FC",
       "score": {
         "ft": null
       },
       "status": "TIMED",
-      "source_id": 560776
+      "source_id": 560781
     },
     {
       "round": "Matchday 24",
       "date": "2027-02-06",
-      "time": "15:00",
-      "team1": "Everton FC",
-      "team2": "Newcastle United FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560777
-    },
-    {
-      "round": "Matchday 24",
-      "date": "2027-02-06",
-      "time": "15:00",
-      "team1": "Fulham FC",
-      "team2": "Manchester City FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560778
-    },
-    {
-      "round": "Matchday 24",
-      "date": "2027-02-06",
-      "time": "15:00",
-      "team1": "Leeds United FC",
-      "team2": "AFC Bournemouth",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560779
-    },
-    {
-      "round": "Matchday 24",
-      "date": "2027-02-06",
-      "time": "15:00",
+      "time": "17:30",
       "team1": "Manchester United FC",
       "team2": "Chelsea FC",
       "score": {
@@ -3351,44 +3327,44 @@
     },
     {
       "round": "Matchday 24",
-      "date": "2027-02-06",
-      "time": "15:00",
-      "team1": "Nottingham Forest FC",
-      "team2": "Brentford FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560781
-    },
-    {
-      "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
+      "date": "2027-02-07",
+      "time": "14:00",
       "team1": "Everton FC",
-      "team2": "Leeds United FC",
+      "team2": "Newcastle United FC",
       "score": {
         "ft": null
       },
       "status": "TIMED",
-      "source_id": 560782
+      "source_id": 560777
     },
     {
-      "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
-      "team1": "Coventry City FC",
+      "round": "Matchday 24",
+      "date": "2027-02-07",
+      "time": "14:00",
+      "team1": "Fulham FC",
+      "team2": "Manchester City FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560778
+    },
+    {
+      "round": "Matchday 24",
+      "date": "2027-02-07",
+      "time": "16:30",
+      "team1": "Arsenal FC",
       "team2": "Liverpool FC",
       "score": {
         "ft": null
       },
       "status": "TIMED",
-      "source_id": 560783
+      "source_id": 560772
     },
     {
       "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
+      "date": "2027-02-09",
+      "time": "19:30",
       "team1": "Hull City AFC",
       "team2": "Sunderland AFC",
       "score": {
@@ -3399,8 +3375,8 @@
     },
     {
       "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
+      "date": "2027-02-09",
+      "time": "19:30",
       "team1": "Aston Villa FC",
       "team2": "AFC Bournemouth",
       "score": {
@@ -3411,8 +3387,8 @@
     },
     {
       "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
+      "date": "2027-02-09",
+      "time": "19:30",
       "team1": "Crystal Palace FC",
       "team2": "Brentford FC",
       "score": {
@@ -3423,44 +3399,8 @@
     },
     {
       "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
-      "team1": "Newcastle United FC",
-      "team2": "Chelsea FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560787
-    },
-    {
-      "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
-      "team1": "Fulham FC",
-      "team2": "Nottingham Forest FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560788
-    },
-    {
-      "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
-      "team1": "Tottenham Hotspur FC",
-      "team2": "Manchester City FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560789
-    },
-    {
-      "round": "Matchday 25",
-      "date": "2027-02-10",
-      "time": "20:00",
+      "date": "2027-02-09",
+      "time": "20:15",
       "team1": "Manchester United FC",
       "team2": "Brighton & Hove Albion FC",
       "score": {
@@ -3472,6 +3412,66 @@
     {
       "round": "Matchday 25",
       "date": "2027-02-10",
+      "time": "19:30",
+      "team1": "Everton FC",
+      "team2": "Leeds United FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560782
+    },
+    {
+      "round": "Matchday 25",
+      "date": "2027-02-10",
+      "time": "19:30",
+      "team1": "Coventry City FC",
+      "team2": "Liverpool FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560783
+    },
+    {
+      "round": "Matchday 25",
+      "date": "2027-02-10",
+      "time": "19:30",
+      "team1": "Newcastle United FC",
+      "team2": "Chelsea FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560787
+    },
+    {
+      "round": "Matchday 25",
+      "date": "2027-02-10",
+      "time": "19:30",
+      "team1": "Fulham FC",
+      "team2": "Nottingham Forest FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560788
+    },
+    {
+      "round": "Matchday 25",
+      "date": "2027-02-10",
+      "time": "20:15",
+      "team1": "Tottenham Hotspur FC",
+      "team2": "Manchester City FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560789
+    },
+    {
+      "round": "Matchday 25",
+      "date": "2027-02-11",
       "time": "20:00",
       "team1": "Ipswich Town FC",
       "team2": "Arsenal FC",
@@ -3484,14 +3484,14 @@
     {
       "round": "Matchday 26",
       "date": "2027-02-20",
-      "time": "15:00",
-      "team1": "Manchester City FC",
-      "team2": "Newcastle United FC",
+      "time": "12:30",
+      "team1": "Arsenal FC",
+      "team2": "Fulham FC",
       "score": {
         "ft": null
       },
       "status": "TIMED",
-      "source_id": 560792
+      "source_id": 560797
     },
     {
       "round": "Matchday 26",
@@ -3533,54 +3533,6 @@
       "round": "Matchday 26",
       "date": "2027-02-20",
       "time": "15:00",
-      "team1": "Liverpool FC",
-      "team2": "Hull City AFC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560796
-    },
-    {
-      "round": "Matchday 26",
-      "date": "2027-02-20",
-      "time": "15:00",
-      "team1": "Arsenal FC",
-      "team2": "Fulham FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560797
-    },
-    {
-      "round": "Matchday 26",
-      "date": "2027-02-20",
-      "time": "15:00",
-      "team1": "Nottingham Forest FC",
-      "team2": "Manchester United FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560798
-    },
-    {
-      "round": "Matchday 26",
-      "date": "2027-02-20",
-      "time": "15:00",
-      "team1": "Brighton & Hove Albion FC",
-      "team2": "Tottenham Hotspur FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560799
-    },
-    {
-      "round": "Matchday 26",
-      "date": "2027-02-20",
-      "time": "15:00",
       "team1": "Sunderland AFC",
       "team2": "Everton FC",
       "score": {
@@ -3602,6 +3554,78 @@
       "source_id": 560801
     },
     {
+      "round": "Matchday 26",
+      "date": "2027-02-20",
+      "time": "17:30",
+      "team1": "Manchester City FC",
+      "team2": "Newcastle United FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560792
+    },
+    {
+      "round": "Matchday 26",
+      "date": "2027-02-21",
+      "time": "14:00",
+      "team1": "Liverpool FC",
+      "team2": "Hull City AFC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560796
+    },
+    {
+      "round": "Matchday 26",
+      "date": "2027-02-21",
+      "time": "16:30",
+      "team1": "Nottingham Forest FC",
+      "team2": "Manchester United FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560798
+    },
+    {
+      "round": "Matchday 26",
+      "date": "2027-02-22",
+      "time": "20:00",
+      "team1": "Brighton & Hove Albion FC",
+      "team2": "Tottenham Hotspur FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560799
+    },
+    {
+      "round": "Matchday 27",
+      "date": "2027-02-26",
+      "time": "20:00",
+      "team1": "Fulham FC",
+      "team2": "Leeds United FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560807
+    },
+    {
+      "round": "Matchday 27",
+      "date": "2027-02-27",
+      "time": "12:30",
+      "team1": "Hull City AFC",
+      "team2": "Manchester City FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560811
+    },
+    {
       "round": "Matchday 27",
       "date": "2027-02-27",
       "time": "15:00",
@@ -3612,18 +3636,6 @@
       },
       "status": "TIMED",
       "source_id": 560802
-    },
-    {
-      "round": "Matchday 27",
-      "date": "2027-02-27",
-      "time": "15:00",
-      "team1": "Manchester United FC",
-      "team2": "Arsenal FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560803
     },
     {
       "round": "Matchday 27",
@@ -3665,42 +3677,6 @@
       "round": "Matchday 27",
       "date": "2027-02-27",
       "time": "15:00",
-      "team1": "Fulham FC",
-      "team2": "Leeds United FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560807
-    },
-    {
-      "round": "Matchday 27",
-      "date": "2027-02-27",
-      "time": "15:00",
-      "team1": "Aston Villa FC",
-      "team2": "Chelsea FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560808
-    },
-    {
-      "round": "Matchday 27",
-      "date": "2027-02-27",
-      "time": "15:00",
-      "team1": "Tottenham Hotspur FC",
-      "team2": "Liverpool FC",
-      "score": {
-        "ft": null
-      },
-      "status": "TIMED",
-      "source_id": 560809
-    },
-    {
-      "round": "Matchday 27",
-      "date": "2027-02-27",
-      "time": "15:00",
       "team1": "Newcastle United FC",
       "team2": "Brentford FC",
       "score": {
@@ -3712,14 +3688,38 @@
     {
       "round": "Matchday 27",
       "date": "2027-02-27",
-      "time": "15:00",
-      "team1": "Hull City AFC",
-      "team2": "Manchester City FC",
+      "time": "17:30",
+      "team1": "Tottenham Hotspur FC",
+      "team2": "Liverpool FC",
       "score": {
         "ft": null
       },
       "status": "TIMED",
-      "source_id": 560811
+      "source_id": 560809
+    },
+    {
+      "round": "Matchday 27",
+      "date": "2027-02-28",
+      "time": "14:00",
+      "team1": "Aston Villa FC",
+      "team2": "Chelsea FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560808
+    },
+    {
+      "round": "Matchday 27",
+      "date": "2027-02-28",
+      "time": "16:30",
+      "team1": "Manchester United FC",
+      "team2": "Arsenal FC",
+      "score": {
+        "ft": null
+      },
+      "status": "TIMED",
+      "source_id": 560803
     },
     {
       "round": "Matchday 28",
