@@ -2582,7 +2582,7 @@
       "home_team": "Coventry City FC",
       "away_team": "Chelsea FC",
       "probabilities": {
-        "home_win": 0.3176035078387633,
+        "home_win": 0.31760350783876323,
         "draw": 0.26317881410048094,
         "away_win": 0.4192176780607558
       },
@@ -2597,7 +2597,7 @@
         "away_goals_scored_5": 2.0,
         "away_goals_conceded_5": 1.8
       },
-      "recorded_at": "2026-12-25T14:01:15.437740+00:00"
+      "recorded_at": "2026-12-26T06:07:14.067439+00:00"
     },
     "[\"2026_27\", \"Manchester United FC\", \"Nottingham Forest FC\"]": {
       "season": "2026_27",
@@ -2629,7 +2629,7 @@
       "away_team": "Arsenal FC",
       "probabilities": {
         "home_win": 0.1272526014096869,
-        "draw": 0.29385623289409085,
+        "draw": 0.2938562328940909,
         "away_win": 0.5788911656962222
       },
       "features": {
@@ -2643,7 +2643,7 @@
         "away_goals_scored_5": 2.2,
         "away_goals_conceded_5": 1.4
       },
-      "recorded_at": "2026-12-25T14:01:15.437740+00:00"
+      "recorded_at": "2026-12-26T06:07:14.067439+00:00"
     }
   }
 }
