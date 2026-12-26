@@ -2408,9 +2408,12 @@
       "team1": "Aston Villa FC",
       "team2": "Leeds United FC",
       "score": {
-        "ft": null
+        "ft": [
+          2,
+          0
+        ]
       },
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source_id": 560702
     },
     {
@@ -2420,9 +2423,12 @@
       "team1": "Everton FC",
       "team2": "Sunderland AFC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          2
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560705
     },
     {
@@ -2432,9 +2438,12 @@
       "team1": "Fulham FC",
       "team2": "Brighton & Hove Albion FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          4
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560708
     },
     {
@@ -2444,9 +2453,12 @@
       "team1": "Tottenham Hotspur FC",
       "team2": "AFC Bournemouth",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560709
     },
     {
@@ -2456,9 +2468,12 @@
       "team1": "Ipswich Town FC",
       "team2": "Brentford FC",
       "score": {
-        "ft": null
+        "ft": [
+          0,
+          0
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560711
     },
     {
@@ -2468,9 +2483,12 @@
       "team1": "Hull City AFC",
       "team2": "Liverpool FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          1
+        ]
       },
-      "status": "TIMED",
+      "status": "FINISHED",
       "source_id": 560710
     },
     {
@@ -2482,7 +2500,7 @@
       "score": {
         "ft": null
       },
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source_id": 560707
     },
     {
