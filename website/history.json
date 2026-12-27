@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-26T21:59:06.029105+00:00",
+  "generated_at": "2026-12-27T05:56:17.512602+00:00",
   "fixtures": [
+    {
+      "season": "2026_27",
+      "date": "2026-12-26",
+      "home_team": "Newcastle United FC",
+      "away_team": "Manchester City FC",
+      "probabilities": {
+        "home_win": 0.3274664660278724,
+        "draw": 0.3368111210762028,
+        "away_win": 0.33572241289592475
+      },
+      "features": {
+        "home_elo_before": 1591.0485848597439,
+        "away_elo_before": 1719.8184890741888,
+        "elo_difference": -128.76990421444498,
+        "home_form_5": 2.4,
+        "away_form_5": 1.8,
+        "home_goals_scored_5": 2.0,
+        "home_goals_conceded_5": 0.6,
+        "away_goals_scored_5": 2.0,
+        "away_goals_conceded_5": 1.4
+      },
+      "recorded_at": "2026-12-19T21:26:56.875569+00:00",
+      "kickoff_at": "2026-12-26T20:00:00+00:00",
+      "kickoff_time_known": true,
+      "home_goals": 1,
+      "away_goals": 2
+    },
     {
       "season": "2026_27",
       "date": "2026-12-26",

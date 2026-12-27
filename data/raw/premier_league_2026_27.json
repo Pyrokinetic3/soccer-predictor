@@ -2498,9 +2498,12 @@
       "team1": "Newcastle United FC",
       "team2": "Manchester City FC",
       "score": {
-        "ft": null
+        "ft": [
+          1,
+          2
+        ]
       },
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source_id": 560707
     },
     {
