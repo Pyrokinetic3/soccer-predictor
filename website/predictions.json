@@ -1,31 +1,8 @@
 {
-  "generated_at": "2026-12-29T20:05:50.926625+00:00",
-  "history_through": "2026-12-27",
+  "generated_at": "2026-12-30T06:43:57.528584+00:00",
+  "history_through": "2026-12-29",
   "round": "Next 10 fixtures",
   "fixtures": [
-    {
-      "season": "2026_27",
-      "date": "2026-12-29",
-      "home_team": "Everton FC",
-      "away_team": "Manchester City FC",
-      "probabilities": {
-        "home_win": 0.2215884700997305,
-        "draw": 0.2732517049386258,
-        "away_win": 0.5051598249616438
-      },
-      "features": {
-        "home_elo_before": 1483.7093492551678,
-        "away_elo_before": 1735.360254403221,
-        "elo_difference": -251.6509051480532,
-        "home_form_5": 0.2,
-        "away_form_5": 2.2,
-        "home_goals_scored_5": 1.0,
-        "home_goals_conceded_5": 2.0,
-        "away_goals_scored_5": 2.0,
-        "away_goals_conceded_5": 1.2
-      },
-      "recorded_at": "2026-12-27T05:56:17.512602+00:00"
-    },
     {
       "season": "2026_27",
       "date": "2026-12-30",
@@ -193,22 +170,22 @@
       "home_team": "Leeds United FC",
       "away_team": "Everton FC",
       "probabilities": {
-        "home_win": 0.5010963083936978,
-        "draw": 0.2872035472215407,
-        "away_win": 0.21170014438476156
+        "home_win": 0.5153937022687676,
+        "draw": 0.3025763091933664,
+        "away_win": 0.1820299885378661
       },
       "features": {
-        "home_elo_before": 1606.000601587502,
-        "away_elo_before": 1483.7093492551678,
-        "elo_difference": 122.29125233233412,
-        "home_form_5": 1.4,
-        "away_form_5": 0.2,
-        "home_goals_scored_5": 1.0,
-        "home_goals_conceded_5": 1.0,
-        "away_goals_scored_5": 1.0,
-        "away_goals_conceded_5": 2.0
+        "home_elo_before": 1627.169423231946,
+        "away_elo_before": 1494.1684415613838,
+        "elo_difference": 133.00098167056217,
+        "home_form_5": 2.0,
+        "away_form_5": 0.4,
+        "home_goals_scored_5": 2.0,
+        "home_goals_conceded_5": 0.6,
+        "away_goals_scored_5": 0.8,
+        "away_goals_conceded_5": 1.6
       },
-      "recorded_at": "2026-12-29T20:05:50.926625+00:00"
+      "recorded_at": "2026-12-30T06:43:57.528584+00:00"
     },
     {
       "season": "2026_27",
@@ -216,9 +193,9 @@
       "home_team": "Liverpool FC",
       "away_team": "Coventry City FC",
       "probabilities": {
-        "home_win": 0.6641170873866578,
-        "draw": 0.2129465723558312,
-        "away_win": 0.12293634025751113
+        "home_win": 0.6641170873866576,
+        "draw": 0.21294657235583128,
+        "away_win": 0.12293634025751111
       },
       "features": {
         "home_elo_before": 1646.5838149039844,
@@ -231,7 +208,30 @@
         "away_goals_scored_5": 1.0,
         "away_goals_conceded_5": 2.6
       },
-      "recorded_at": "2026-12-29T20:05:50.926625+00:00"
+      "recorded_at": "2026-12-30T06:43:57.528584+00:00"
+    },
+    {
+      "season": "2026_27",
+      "date": "2027-01-02",
+      "home_team": "Sunderland AFC",
+      "away_team": "Hull City AFC",
+      "probabilities": {
+        "home_win": 0.4246843922760232,
+        "draw": 0.2957929025537567,
+        "away_win": 0.27952270517022004
+      },
+      "features": {
+        "home_elo_before": 1530.7366802814197,
+        "away_elo_before": 1555.159454788069,
+        "elo_difference": -24.422774506649375,
+        "home_form_5": 1.6,
+        "away_form_5": 1.4,
+        "home_goals_scored_5": 1.6,
+        "home_goals_conceded_5": 1.2,
+        "away_goals_scored_5": 1.2,
+        "away_goals_conceded_5": 1.6
+      },
+      "recorded_at": "2026-12-30T06:43:57.528584+00:00"
     }
   ]
 }
