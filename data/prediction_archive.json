@@ -3066,8 +3066,8 @@
       "away_team": "Tottenham Hotspur FC",
       "probabilities": {
         "home_win": 0.6254129813790393,
-        "draw": 0.21400999055875064,
-        "away_win": 0.16057702806220994
+        "draw": 0.21400999055875075,
+        "away_win": 0.16057702806220997
       },
       "features": {
         "home_elo_before": 1724.901162097005,
@@ -3080,7 +3080,7 @@
         "away_goals_scored_5": 0.8,
         "away_goals_conceded_5": 1.2
       },
-      "recorded_at": "2026-12-30T23:32:35.068222+00:00"
+      "recorded_at": "2027-01-02T06:39:39.915820+00:00"
     },
     "[\"2026_27\", \"Chelsea FC\", \"Newcastle United FC\"]": {
       "season": "2026_27",
@@ -3090,7 +3090,7 @@
       "probabilities": {
         "home_win": 0.4003468108389758,
         "draw": 0.32792678721192603,
-        "away_win": 0.2717264019490982
+        "away_win": 0.27172640194909825
       },
       "features": {
         "home_elo_before": 1576.7624555852024,
@@ -3103,7 +3103,30 @@
         "away_goals_scored_5": 2.0,
         "away_goals_conceded_5": 1.2
       },
-      "recorded_at": "2026-12-30T23:32:35.068222+00:00"
+      "recorded_at": "2027-01-02T06:39:39.915820+00:00"
+    },
+    "[\"2026_27\", \"Arsenal FC\", \"Brentford FC\"]": {
+      "season": "2026_27",
+      "date": "2027-01-05",
+      "home_team": "Arsenal FC",
+      "away_team": "Brentford FC",
+      "probabilities": {
+        "home_win": 0.6592478214055334,
+        "draw": 0.19836859063620998,
+        "away_win": 0.14238358795825656
+      },
+      "features": {
+        "home_elo_before": 1790.6991498448058,
+        "away_elo_before": 1622.3730562291903,
+        "elo_difference": 168.3260936156155,
+        "home_form_5": 2.2,
+        "away_form_5": 1.6,
+        "home_goals_scored_5": 2.2,
+        "home_goals_conceded_5": 1.2,
+        "away_goals_scored_5": 1.4,
+        "away_goals_conceded_5": 1.2
+      },
+      "recorded_at": "2027-01-02T06:39:39.915820+00:00"
     }
   }
 }
